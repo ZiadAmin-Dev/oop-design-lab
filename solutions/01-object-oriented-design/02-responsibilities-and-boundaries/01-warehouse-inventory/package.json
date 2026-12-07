@@ -1,0 +1,15 @@
+{
+  "name": "warehouse-inventory-solution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference solution for Stage 1 Lesson 02 exercise: Warehouse Inventory (TypeScript).",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
