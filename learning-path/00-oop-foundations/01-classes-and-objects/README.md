@@ -205,7 +205,7 @@ not a default tool.
 - This lesson does not teach inheritance, interfaces, or patterns — they are
   not needed for the problem in §1, so they stay out of scope.
 - Encapsulation as a full design topic is the *next* lesson
-  ([02-encapsulation-and-abstraction](../02-encapsulation-and-abstraction/README.md)).
+  ([02-encapsulation](../02-encapsulation/README.md)).
   Here we only use its smallest idea: keep the balance changeable only through
   methods.
 
@@ -536,7 +536,7 @@ domain. Its complete reference solution is always in
   state, identity, invariant
 - [Learning method](../../../docs/overview/learning-method.md) — Guided Mode
   and what counts as understanding
-- Next lesson: [02-encapsulation-and-abstraction](../02-encapsulation-and-abstraction/README.md)
+- Next lesson: [02-encapsulation](../02-encapsulation/README.md)
 
 ## Completion check
 

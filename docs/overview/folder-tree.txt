@@ -122,13 +122,19 @@ oop-design-lab/
         diagrams/
         examples/
         exercises/
-      02-encapsulation-and-abstraction/
+      02-encapsulation/
         README.md
         design-decisions/
         diagrams/
         examples/
         exercises/
-      03-inheritance/
+      03-abstraction/
+        README.md
+        design-decisions/
+        diagrams/
+        examples/
+        exercises/
+      04-inheritance/
         README.md
         scenario-ideas.md
         design-decisions/
@@ -139,19 +145,19 @@ oop-design-lab/
             src/
             tests/
         exercises/
-      04-polymorphism/
+      05-polymorphism/
         README.md
         design-decisions/
         diagrams/
         examples/
         exercises/
-      05-composition/
+      06-composition/
         README.md
         design-decisions/
         diagrams/
         examples/
         exercises/
-      06-delegation/
+      07-delegation/
         README.md
         design-decisions/
         diagrams/

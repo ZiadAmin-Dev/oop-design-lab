@@ -27,7 +27,8 @@ Track completion in [progress](../progress/progress.md).
 
 ## 0. OOP Foundations & Object-Oriented Thinking
 - Classes and Objects: class vs object, state, behavior, identity, lifetime, mutable vs immutable objects, instance vs static members, creation and initialization.
-- Encapsulation and Abstraction: data encapsulation, information hiding, public interface vs implementation, behavior vs data exposure, protected state, invariants.
+- Encapsulation: data encapsulation, hiding state, behavior vs data exposure, protected state, defensive copies, invariants, compile-time vs run-time privacy.
+- Abstraction: public interface vs implementation, hiding mechanism behind contracts, swappable implementations, caller-first contract design, leaky abstractions.
 - Inheritance: extends, super(...) constructor chain, protected members, abstract classes, overriding, Is-A discipline, limitations.
 - Polymorphism: runtime polymorphism, dynamic dispatch, interfaces vs abstract contracts, subtyping, upcasting, instanceof narrowing vs unsafe casts, substitutability.
 - Composition: object composition, Has-A vs Is-A, constructor injection, independent variation, sharing parts, composition vs inheritance.

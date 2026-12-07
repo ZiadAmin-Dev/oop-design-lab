@@ -15,8 +15,8 @@ behavior-oriented vs. data-oriented design.
 - **Stage:** 1 — Object-Oriented Design Fundamentals
 - **Topic folder:** `learning-path/01-object-oriented-design/01-object-oriented-thinking/`
 - **Prerequisites:** Stage 0 complete in reading order — especially
-  [Lesson 05 — Composition](../../00-oop-foundations/05-composition/README.md) and
-  [Lesson 06 — Delegation](../../00-oop-foundations/06-delegation/README.md),
+  [Lesson 06 — Composition](../../00-oop-foundations/06-composition/README.md) and
+  [Lesson 07 — Delegation](../../00-oop-foundations/07-delegation/README.md),
   whose collaborators this lesson puts to work.
 - **Reference pages:**
   [TypeScript quick reference](../../../reference/typescript-quick-reference.md),
@@ -174,7 +174,7 @@ requirement sentence and a method name disagree, one of them is wrong.
 ### 2.7 What this thinking does not solve
 
 - It does not guarantee the *right* boundaries — first sketches are
-  hypotheses that change requests will test (Lesson 06, Design for Change).
+  hypotheses that change requests will test (Stage 1, Lesson 06 — Design for Change).
 - Noun/verb analysis alone cannot assign responsibilities; §2.3's
   filters and change-pressure thinking do that work.
 - More objects is not more object-oriented. A value that needs no
@@ -490,7 +490,7 @@ in [`solutions/`](../../../solutions/01-object-oriented-design/01-object-oriente
   responsibility terms as used here
 - [Learning method](../../../docs/overview/learning-method.md) — Guided
   Mode and what counts as understanding
-- Previous stage: [Lesson 06 — Delegation](../../00-oop-foundations/06-delegation/README.md)
+- Previous stage: [Lesson 07 — Delegation](../../00-oop-foundations/07-delegation/README.md)
 - Next lesson: [02-responsibilities-and-boundaries](../02-responsibilities-and-boundaries/README.md)
 
 ## Completion check
