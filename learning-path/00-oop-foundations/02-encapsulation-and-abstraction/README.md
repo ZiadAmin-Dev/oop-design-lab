@@ -494,7 +494,7 @@ domain. Its complete reference solution is always in
 - [Learning method](../../../docs/overview/learning-method.md) — Guided
   Mode and what counts as understanding
 - Previous lesson: [01-classes-and-objects](../01-classes-and-objects/README.md)
-- Next lesson: [03-inheritance-and-polymorphism](../03-inheritance-and-polymorphism/README.md)
+- Next lesson: [03-inheritance](../03-inheritance/README.md)
 
 ## Completion check
 

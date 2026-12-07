@@ -128,7 +128,7 @@ oop-design-lab/
         diagrams/
         examples/
         exercises/
-      03-inheritance-and-polymorphism/
+      03-inheritance/
         README.md
         scenario-ideas.md
         design-decisions/
@@ -139,7 +139,19 @@ oop-design-lab/
             src/
             tests/
         exercises/
-      04-composition-and-delegation/
+      04-polymorphism/
+        README.md
+        design-decisions/
+        diagrams/
+        examples/
+        exercises/
+      05-composition/
+        README.md
+        design-decisions/
+        diagrams/
+        examples/
+        exercises/
+      06-delegation/
         README.md
         design-decisions/
         diagrams/

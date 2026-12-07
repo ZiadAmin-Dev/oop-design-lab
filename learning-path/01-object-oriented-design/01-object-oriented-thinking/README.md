@@ -15,7 +15,8 @@ behavior-oriented vs. data-oriented design.
 - **Stage:** 1 — Object-Oriented Design Fundamentals
 - **Topic folder:** `learning-path/01-object-oriented-design/01-object-oriented-thinking/`
 - **Prerequisites:** Stage 0 complete in reading order — especially
-  [Lesson 04 — Composition and Delegation](../../00-oop-foundations/04-composition-and-delegation/README.md),
+  [Lesson 05 — Composition](../../00-oop-foundations/05-composition/README.md) and
+  [Lesson 06 — Delegation](../../00-oop-foundations/06-delegation/README.md),
   whose collaborators this lesson puts to work.
 - **Reference pages:**
   [TypeScript quick reference](../../../reference/typescript-quick-reference.md),
@@ -489,7 +490,7 @@ in [`solutions/`](../../../solutions/01-object-oriented-design/01-object-oriente
   responsibility terms as used here
 - [Learning method](../../../docs/overview/learning-method.md) — Guided
   Mode and what counts as understanding
-- Previous stage: [Lesson 04 — Composition and Delegation](../../00-oop-foundations/04-composition-and-delegation/README.md)
+- Previous stage: [Lesson 06 — Delegation](../../00-oop-foundations/06-delegation/README.md)
 - Next lesson: [02-responsibilities-and-boundaries](../02-responsibilities-and-boundaries/README.md)
 
 ## Completion check

@@ -23,4 +23,4 @@ Short notes on principles that appear often but are not part of GRASP or SOLID.
 ## Related
 
 - [Additional principles lesson](../../learning-path/03-design-principles/05-additional-principles/README.md)
-- [Composition and delegation](../../learning-path/00-oop-foundations/04-composition-and-delegation/README.md)
+- [Composition](../../learning-path/00-oop-foundations/05-composition/README.md), [Delegation](../../learning-path/00-oop-foundations/06-delegation/README.md)

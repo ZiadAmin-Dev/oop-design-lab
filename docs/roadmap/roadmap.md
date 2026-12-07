@@ -28,8 +28,10 @@ Track completion in [progress](../progress/progress.md).
 ## 0. OOP Foundations & Object-Oriented Thinking
 - Classes and Objects: class vs object, state, behavior, identity, lifetime, mutable vs immutable objects, instance vs static members, creation and initialization.
 - Encapsulation and Abstraction: data encapsulation, information hiding, public interface vs implementation, behavior vs data exposure, protected state, invariants.
-- Inheritance and Polymorphism: inheritance, overriding, runtime polymorphism, dynamic dispatch, abstract classes, interfaces, subtyping, upcasting/downcasting, limitations.
-- Composition: object composition, delegation, Has-A vs Is-A, composition vs inheritance, collaboration.
+- Inheritance: extends, super(...) constructor chain, protected members, abstract classes, overriding, Is-A discipline, limitations.
+- Polymorphism: runtime polymorphism, dynamic dispatch, interfaces vs abstract contracts, subtyping, upcasting, instanceof narrowing vs unsafe casts, substitutability.
+- Composition: object composition, Has-A vs Is-A, constructor injection, independent variation, sharing parts, composition vs inheritance.
+- Delegation: forwarding messages to collaborators, added value (guards, sequencing, translation, caching), fail-fast, pass-through smells, one-way dependencies.
 
 ## 1. Object-Oriented Design Fundamentals
 - Object-oriented thinking: procedural vs OOP, identifying objects from requirements, real-world/business concepts, collaborators, behavior-oriented vs data-oriented design.

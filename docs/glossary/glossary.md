@@ -13,9 +13,11 @@ Short working definitions, not full lessons. Follow a link when you need the des
 | Encapsulation | Hiding internal state and exposing only meaningful behavior. | [Encapsulation in design](../../learning-path/01-object-oriented-design/04-encapsulation-in-design/README.md) |
 | Abstraction | Showing the essential contract while hiding implementation detail. | [Encapsulation and abstraction](../../learning-path/00-oop-foundations/02-encapsulation-and-abstraction/README.md) |
 | Interface | A contract of members that an implementation must provide. | [TypeScript quick reference](../../reference/typescript-quick-reference.md) |
-| Abstract class | A base type that may hold shared state and force subclasses to implement members. | [Inheritance and polymorphism](../../learning-path/00-oop-foundations/03-inheritance-and-polymorphism/README.md) |
-| Polymorphism | Using one contract while different implementations supply the behavior. | [Inheritance and polymorphism](../../learning-path/00-oop-foundations/03-inheritance-and-polymorphism/README.md) |
-| Composition | Building an object from other objects that collaborate. | [Composition and delegation](../../learning-path/00-oop-foundations/04-composition-and-delegation/README.md) |
+| Inheritance | A subtype relationship where a subclass extends a base class and may override its behavior. | [Inheritance](../../learning-path/00-oop-foundations/03-inheritance/README.md) |
+| Abstract class | A base type that may hold shared state and force subclasses to implement members. | [Inheritance](../../learning-path/00-oop-foundations/03-inheritance/README.md) |
+| Polymorphism | Using one contract while different implementations supply the behavior. | [Polymorphism](../../learning-path/00-oop-foundations/04-polymorphism/README.md) |
+| Composition | Building an object from other objects that collaborate. | [Composition](../../learning-path/00-oop-foundations/05-composition/README.md) |
+| Delegation | Forwarding a request to a collaborator that owns the actual behavior, adding guards, sequencing, or result handling. | [Delegation](../../learning-path/00-oop-foundations/06-delegation/README.md) |
 | Association | A relationship where one object knows another. | [Class diagram notation](../../reference/uml/class-diagrams.md) |
 | Aggregation | A whole/part relationship where the part can live independently. | [Relationship types](../../learning-path/02-relationships-and-dependencies/01-relationship-types/README.md) |
 | Composition (UML) | A whole/part relationship where the part is owned by the whole. | [Class diagram notation](../../reference/uml/class-diagrams.md) |
