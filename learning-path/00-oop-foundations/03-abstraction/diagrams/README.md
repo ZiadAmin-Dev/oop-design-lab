@@ -10,7 +10,7 @@ comparing implementations behind one contract. Notation follows
 | Question | Diagram | Where |
 |---|---|---|
 | What is the contract, and which implementations hide behind it? | `classDiagram` | Embedded in [Lesson §3](../README.md#3-small-typescript-example) so GitHub renders it beside the explanation |
-| How does the display use any sensor without knowing which? | `sequenceDiagram` with `autonumber` | [02-display-sequence.md](./02-display-sequence.md) |
+| How does Settings use any store without knowing which? | `sequenceDiagram` with `autonumber` | [02-settings-sequence.md](./02-settings-sequence.md) |
 | What stays the same when the implementation behind the contract changes? | `flowchart` | [03-implementation-swap.md](./03-implementation-swap.md) |
 
 The class diagram is intentionally **not copied here** (embed in the

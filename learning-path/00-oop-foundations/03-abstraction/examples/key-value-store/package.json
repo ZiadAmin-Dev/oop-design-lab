@@ -1,8 +1,8 @@
 {
-  "name": "weather-sensors-example",
+  "name": "key-value-store-example",
   "version": "1.0.0",
   "private": true,
-  "description": "Lesson 03 runnable example: abstraction in TypeScript.",
+  "description": "Lesson 03 runnable example: abstraction with a key-value store in TypeScript.",
   "type": "module",
   "scripts": {
     "test": "vitest run",
