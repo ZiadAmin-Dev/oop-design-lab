@@ -595,7 +595,5 @@ oop-design-lab/
       README.md
       sequence-diagrams.md
       state-machine-diagrams.md
-  scripts/
-    check-links.ps1
   solutions/
     README.md

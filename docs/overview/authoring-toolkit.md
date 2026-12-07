@@ -16,7 +16,7 @@ The rule is simple: **text first, pictures second, proof third**. A diagram supp
 | Does the design actually work? | C# project + xUnit tests | `examples/…/src/` and `tests/` |
 | What should the learner try before seeing the answer? | Exercise with task-list criteria | `exercises/` |
 | How do I hide a hint until it is wanted? | `<details>` block | `exercises/` |
-| Are all links still valid? | `scripts/check-links.ps1` | Run before committing |
+| Are all links still valid? | A local link checker kept outside this repository | Run before committing |
 
 ## Mermaid starter snippets
 
@@ -111,11 +111,7 @@ Never use an external embedded video as the only explanation. Put such links in 
 ## Validate before committing
 
 1. Check Mermaid syntax in `mermaid.live`, or optionally with `npx -y @mermaid-js/mermaid-cli`. No package needs to be installed for normal work.
-2. Run the link checker:
-
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File scripts/check-links.ps1
-   ```
+2. Verify that every local link resolves. Use a link checker kept outside this repository; helper scripts are not published here.
 
 3. Run `dotnet test` for any C# example and report the real result.
 4. Confirm the quality checklist below.

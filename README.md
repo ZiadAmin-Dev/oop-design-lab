@@ -70,7 +70,6 @@ Examples deliberately use different domains. PDF conversion explains an abstract
 | [`reference/`](./reference/README.md) | Quick lookup: principles, patterns, UML, DDD, testing, architecture, and an LLD playbook |
 | [`docs/`](./docs/README.md) | Roadmap, templates, glossary, progress, session records, and decisions |
 | [`solutions/`](./solutions/README.md) | Reference solutions — attempt the exercise first |
-| [`scripts/`](./scripts/check-links.ps1) | Small checks, including the Markdown link checker |
 
 Examples stay independent. There is no single root solution that forces unrelated lessons together. See [ADR-002](./docs/design-decisions/ADR-002-independent-labs.md).
 

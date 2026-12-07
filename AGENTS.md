@@ -54,14 +54,14 @@ For each topic, follow this sequence:
 - Follow the notation and examples in `reference/uml/`. Prioritize Class → Sequence → State Machine diagrams, and use other diagram types only when needed.
 - Show multiplicity and relationship labels only when they express real rules.
 - Prefer progressive static diagrams over animation. Use an animated GIF only when motion is essential to the lesson; store it in that lesson's `diagrams/` folder with a caption, Mermaid source, and a text explanation that stands alone.
-- Validate before committing: check Mermaid syntax (`mermaid.live` or optional `mermaid-cli`) and run `scripts/check-links.ps1`. Never claim tests were run unless they were.
+- Validate before committing: check Mermaid syntax (`mermaid.live` or optional `mermaid-cli`) and verify local links resolve. Never claim tests were run unless they were.
 
 ## Repository rules
 - Treat every existing folder and file as a living draft: improve, extend, or remove initial placeholders when the learning goal requires it. Explain significant structural changes.
 - Read the relevant roadmap and module README before starting a new lesson.
 - Keep concept explanations in `learning-path/`, exercises with their own instructions, and integrated LLD problems in `case-studies/`.
 - Use `docs/templates/` for lessons, exercises, case studies, sessions, and Architecture Decision Records (ADRs).
-- Use `docs/overview/authoring-toolkit.md` to choose tools and `scripts/check-links.ps1` to validate Markdown.
+- Use `docs/overview/authoring-toolkit.md` to choose tools and validate Markdown.
 - Update `docs/progress/progress.md` only when a topic has actually been completed.
 - Record important alternatives and trade-offs in `design-decisions/` or ADRs.
 - Do not reorganize the repository or rename established paths without explaining why and obtaining agreement.
