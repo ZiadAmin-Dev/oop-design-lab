@@ -27,7 +27,7 @@ interface OrderLine {
  *   by Customer.placeOrder / Order.attachCustomer).
  */
 export class Order {
-  #reference: string;
+  #reference: string; //e.g. "ORD-2023-0001"
   #lines: OrderLine[] = [];
   #customer: Customer | undefined;
 
