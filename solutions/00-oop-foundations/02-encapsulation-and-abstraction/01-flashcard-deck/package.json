@@ -1,0 +1,15 @@
+{
+  "name": "flashcard-deck-solution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference solution for Lesson 02 exercise: Flashcard Deck (TypeScript).",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

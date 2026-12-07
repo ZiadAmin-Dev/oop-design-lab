@@ -34,5 +34,6 @@ meaningful, following the exercise's reflection questions.
 | Stage | Lesson | Exercise | Solution |
 |---|---|---|---|
 | 0. OOP Foundations | [01 Classes and Objects](../learning-path/00-oop-foundations/01-classes-and-objects/README.md) | [Library Book Copy](../learning-path/00-oop-foundations/01-classes-and-objects/exercises/01-library-book-copy.md) | [Reference solution](./00-oop-foundations/01-classes-and-objects/01-library-book-copy/README.md) |
+| 0. OOP Foundations | [02 Encapsulation and Abstraction](../learning-path/00-oop-foundations/02-encapsulation-and-abstraction/README.md) | [Flashcard Deck](../learning-path/00-oop-foundations/02-encapsulation-and-abstraction/exercises/01-flashcard-deck.md) | [Reference solution](./00-oop-foundations/02-encapsulation-and-abstraction/01-flashcard-deck/README.md) |
 
 Add a row here whenever a lesson's exercise solution is added.
