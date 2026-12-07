@@ -14,4 +14,4 @@ Reusable starting points. Copy a template into the folder where the record belon
 
 - Do not pre-create filled templates for future work. Empty folders already exist for that purpose.
 - A template is a checklist, not a obligation to fill every section. Remove sections that add nothing.
-- Keep each page in simple English, as required by `AGENTS.md`.
+- Keep each page in simple English, as required by the repository language rules.

@@ -1,7 +1,6 @@
 oop-design-lab/
   .gitattributes
   .gitignore
-  AGENTS.md
   README.md
   case-studies/
     README.md

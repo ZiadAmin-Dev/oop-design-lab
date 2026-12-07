@@ -84,7 +84,7 @@ When a lesson needs to show change over time, use **progressive static diagrams*
 3. Add a one-sentence caption explaining what changed.
 4. Stop when the idea is clear — usually two or three diagrams are enough.
 
-This teaches the same sequence as an animation while staying text-based and reviewable. It also follows the `AGENTS.md` rule about splitting large diagrams.
+This teaches the same sequence as an animation while staying text-based and reviewable. It also follows the repository rule about splitting large diagrams.
 
 ## When animation is allowed
 
@@ -129,7 +129,6 @@ Never use an external embedded video as the only explanation. Put such links in 
 
 ## Related
 
-- [AGENTS.md](../../AGENTS.md)
 - [Learning method](./learning-method.md)
 - [UML reference](../../reference/uml/README.md)
 - [Lesson template](../templates/lesson-template.md)

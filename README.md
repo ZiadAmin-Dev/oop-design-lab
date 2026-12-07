@@ -86,8 +86,8 @@ Examples stay independent. There is no single root solution that forces unrelate
 
 All documentation and explanations are written in **simple English** so the repository stays searchable and easy to maintain. Standard technical terms stay in English. See [ADR-003](./docs/design-decisions/ADR-003-english-only-documentation.md).
 
-## Session rules
+## Teaching approach
 
-The AI mentor follows [`AGENTS.md`](./AGENTS.md). It states the lesson sequence, the Guided Mode rules, the diagram rules, and how decisions and progress are recorded.
+The mentor explains before implementing, builds examples in small steps, and records decisions. See the [learning method](./docs/overview/learning-method.md) and the [authoring toolkit](./docs/overview/authoring-toolkit.md).
 
-At the end of a session, the mentor summarizes what was learned, the decision and its reason, the code or tests changed, remaining gaps, and the exact next topic.
+At the end of a session, summarize what was learned, the decision and its reason, the code or tests changed, remaining gaps, and the exact next topic.

@@ -11,7 +11,7 @@ The repository began with mixed Arabic and English documentation. A long-term re
 
 - Write all Markdown documentation, lesson explanations, comments, exercises, and design records in simple English.
 - Keep standard technical terms in English, for example `abstract class`, `Aggregate Root`, and `Dependency Inversion`.
-- Do not add Arabic text to repository files. This includes `AGENTS.md`, `README.md`, templates, and lesson notes.
+- Do not add Arabic text to repository files. This includes READMEs, templates, and lesson notes.
 
 ## Alternatives considered
 
