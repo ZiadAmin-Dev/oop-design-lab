@@ -521,7 +521,8 @@ Try each answer aloud before opening the hint.
 
 Then do the exercise:
 [01-library-book-copy](./exercises/01-library-book-copy.md) — same ideas, new
-domain, no solution provided. Attempt it before looking at any reference.
+domain. Its complete reference solution is always in
+[`solutions/`](../../../solutions/00-oop-foundations/01-classes-and-objects/01-library-book-copy/README.md).
 
 ---
 

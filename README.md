@@ -69,7 +69,7 @@ Examples deliberately use different domains. PDF conversion explains an abstract
 | [`case-studies/`](./case-studies/README.md) | Nine complete LLD systems to design after the modules |
 | [`reference/`](./reference/README.md) | Quick lookup: principles, patterns, UML, DDD, testing, architecture, and an LLD playbook |
 | [`docs/`](./docs/README.md) | Roadmap, templates, glossary, progress, session records, and decisions |
-| [`solutions/`](./solutions/README.md) | Reference solutions — attempt the exercise first |
+| [`solutions/`](./solutions/README.md) | A complete reference solution for every exercise, always present |
 
 Examples stay independent. There is no single root solution that forces unrelated lessons together. See [ADR-002](./docs/design-decisions/ADR-002-independent-labs.md).
 

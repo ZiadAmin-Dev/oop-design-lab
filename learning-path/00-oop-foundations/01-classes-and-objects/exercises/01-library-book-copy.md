@@ -1,8 +1,8 @@
 # Exercise: Library Book Copy
 
-Apply Lesson 01 in a new domain. No solution is provided here — attempt this
-first, then discuss it with your mentor. A reference solution belongs under
-the repository `solutions/` area only after an attempt has been reviewed.
+Apply Lesson 01 in a new domain. A complete reference solution is always
+provided under [`solutions/`](../../../../solutions/00-oop-foundations/01-classes-and-objects/01-library-book-copy/README.md)
+— compare your design and tests against it.
 
 ## Roadmap location
 
@@ -134,5 +134,7 @@ Answer in your notes or to your mentor, in your own words:
 
 ## Reference solution
 
-Store the solution under `solutions/` only after the exercise has been
-attempted and discussed.
+Always provided: [Library Book Copy reference solution](../../../../solutions/00-oop-foundations/01-classes-and-objects/01-library-book-copy/README.md)
+— `solutions/00-oop-foundations/01-classes-and-objects/01-library-book-copy/`
+with its own `package.json`, `src/book-copy.ts`, and
+`tests/book-copy.test.ts` (16 tests passing, typecheck clean).

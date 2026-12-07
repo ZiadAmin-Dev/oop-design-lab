@@ -43,4 +43,8 @@ Reveal hints progressively with `<details>` blocks. Do not put the full solution
 
 ## Reference solution
 
-Store the solution under `solutions/` only after the exercise has been attempted and discussed.
+Always add the complete solution under
+`solutions/<stage-folder>/<lesson-folder>/<exercise-folder>/` (README,
+`package.json`, `src/`, `tests/` — its own independent, tested package),
+and link it here. Every exercise has a solution from the start; see
+[`solutions/README.md`](../../solutions/README.md).

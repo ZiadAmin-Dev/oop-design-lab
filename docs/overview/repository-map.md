@@ -4,7 +4,7 @@
 - `case-studies/`: end-to-end LLD practice integrating several modules.
 - `reference/`: quick-reference library organized by roadmap stage. Start at [`reference/README.md`](../../reference/README.md). It holds lookup tables, notation, and checklists — not lessons.
 - `docs/design-decisions/`: cross-cutting ADRs about the learning repository itself.
-- `solutions/`: completed reference solutions, added only after attempting the exercise.
+- `solutions/`: a complete reference solution for every exercise, always present, mirroring the roadmap structure (`solutions/<stage>/<lesson>/<exercise>/`).
 - `docs/overview/authoring-toolkit.md`: tool choices and validation rules for authors and agents.
 
 ## Where should a new item go?

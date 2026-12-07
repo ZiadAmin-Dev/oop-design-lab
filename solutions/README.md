@@ -1,3 +1,38 @@
 # Reference Solutions
 
-Solutions are deliberately separated from exercises. Attempt the exercise, discuss the approach, and write tests before consulting or publishing a reference solution. Prefer documenting more than one viable design when trade-offs are meaningful.
+## Rule: a solution always exists
+
+**Every exercise in every lesson has a complete reference solution in this
+folder, present from the start.** Do not wait for a learner attempt, and do
+not assume the learner will write anything first — author the solution
+solution-first, prove it with tests, and link it from the exercise.
+
+## Folder structure
+
+Solutions mirror the roadmap so a lesson's exercise is easy to find:
+
+```text
+solutions/
+  <stage-folder>/            e.g. 00-oop-foundations/
+    <lesson-folder>/         e.g. 01-classes-and-objects/
+      <exercise-folder>/     e.g. 01-library-book-copy/
+        README.md            how to run, requirement mapping, rejected alternatives
+        package.json         independent package per solution (pinned lockfile)
+        package-lock.json
+        tsconfig.json        strict TypeScript
+        src/                 implementation
+        tests/               Vitest tests proving the acceptance criteria
+```
+
+Each solution is an independent lab: its own package, its own
+`npm install` / `npm test` / `npm run typecheck`, passing before it is
+linked from the exercise. Document alternatives when trade-offs are
+meaningful, following the exercise's reflection questions.
+
+## Index
+
+| Stage | Lesson | Exercise | Solution |
+|---|---|---|---|
+| 0. OOP Foundations | [01 Classes and Objects](../learning-path/00-oop-foundations/01-classes-and-objects/README.md) | [Library Book Copy](../learning-path/00-oop-foundations/01-classes-and-objects/exercises/01-library-book-copy.md) | [Reference solution](./00-oop-foundations/01-classes-and-objects/01-library-book-copy/README.md) |
+
+Add a row here whenever a lesson's exercise solution is added.
