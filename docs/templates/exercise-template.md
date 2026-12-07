@@ -28,7 +28,7 @@ Use a realistic domain. Keep it independent of other labs.
 
 ## Hints
 
-Reveal hints progressively. Do not put the full solution here.
+Reveal hints progressively with `<details>` blocks. Do not put the full solution here.
 
 ## Suggested tests
 

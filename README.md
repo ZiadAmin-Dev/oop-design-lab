@@ -70,6 +70,7 @@ Examples deliberately use different domains. PDF conversion explains an abstract
 | [`reference/`](./reference/README.md) | Quick lookup: principles, patterns, UML, DDD, testing, architecture, and an LLD playbook |
 | [`docs/`](./docs/README.md) | Roadmap, templates, glossary, progress, session records, and decisions |
 | [`solutions/`](./solutions/README.md) | Reference solutions — attempt the exercise first |
+| [`scripts/`](./scripts/check-links.ps1) | Small checks, including the Markdown link checker |
 
 Examples stay independent. There is no single root solution that forces unrelated lessons together. See [ADR-002](./docs/design-decisions/ADR-002-independent-labs.md).
 
@@ -80,6 +81,7 @@ Examples stay independent. There is no single root solution that forces unrelate
 - Do not introduce a design pattern without a real reason.
 - Do not connect every example to one framework or one application.
 - For C# examples we use .NET 10 and xUnit, with nullable reference types enabled; see [ADR-001](./docs/design-decisions/ADR-001-csharp-toolchain.md). These are tooling choices for the labs, not a requirement of OOP or LLD.
+- Authors and agents should follow the [authoring toolkit](./docs/overview/authoring-toolkit.md) for diagram choices, examples, and validation.
 
 ## Language of the documentation
 

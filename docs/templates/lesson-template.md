@@ -21,7 +21,7 @@ What real requirement or design pain makes this concept useful? Show the difficu
 
 ## 3. Small C# example
 
-Show the smallest useful example. Explain the important code decisions, not every line.
+Show the smallest useful example. Explain the important code decisions, not every line. Use Mermaid for diagrams; see the [authoring toolkit](../overview/authoring-toolkit.md).
 
 ## 4. Alternatives and trade-offs
 

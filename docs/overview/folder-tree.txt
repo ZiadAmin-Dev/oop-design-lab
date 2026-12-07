@@ -1,4 +1,5 @@
 oop-design-lab/
+  .gitattributes
   .gitignore
   AGENTS.md
   README.md
@@ -95,6 +96,7 @@ oop-design-lab/
     glossary/
       glossary.md
     overview/
+      authoring-toolkit.md
       csharp-guidelines.md
       folder-tree.txt
       learning-method.md
@@ -593,5 +595,7 @@ oop-design-lab/
       README.md
       sequence-diagrams.md
       state-machine-diagrams.md
+  scripts/
+    check-links.ps1
   solutions/
     README.md
