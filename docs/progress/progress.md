@@ -1,11 +1,11 @@
 # Learning Progress
 
-> Update this file only after a topic has been studied, implemented where applicable, and reviewed. A session note in `docs/sessions/` is the evidence.
+> Update this file only after a topic has been studied, implemented where applicable, and reviewed. The lesson files, tests, and design decisions are the evidence.
 
 ## How to update
 
 1. Change `Status` to `In progress` or `Complete` only when it is true.
-2. Link the lesson, exercise, or session note that proves the work.
+2. Link the lesson, exercise, or test that proves the work.
 3. Write remaining questions instead of guessing a topic is finished.
 4. Keep the stage rows stable; add detail in the evidence link, not in extra columns.
 
@@ -43,5 +43,4 @@
 ## Related
 
 - [Roadmap](../roadmap/roadmap.md)
-- [Teaching sessions](../sessions/README.md)
 - [Learning method](../overview/learning-method.md)

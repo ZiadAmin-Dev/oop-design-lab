@@ -3,7 +3,6 @@
 - `learning-path/`: concept-by-concept curriculum. Each module is a teaching unit, not a single product.
 - `case-studies/`: end-to-end LLD practice integrating several modules.
 - `reference/`: quick-reference library organized by roadmap stage. Start at [`reference/README.md`](../../reference/README.md). It holds lookup tables, notation, and checklists — not lessons.
-- `docs/sessions/`: dated records of actual teaching sessions.
 - `docs/design-decisions/`: cross-cutting ADRs about the learning repository itself.
 - `solutions/`: completed reference solutions, added only after attempting the exercise.
 - `docs/overview/authoring-toolkit.md`: tool choices and validation rules for authors and agents.

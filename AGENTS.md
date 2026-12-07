@@ -60,7 +60,7 @@ For each topic, follow this sequence:
 - Treat every existing folder and file as a living draft: improve, extend, or remove initial placeholders when the learning goal requires it. Explain significant structural changes.
 - Read the relevant roadmap and module README before starting a new lesson.
 - Keep concept explanations in `learning-path/`, exercises with their own instructions, and integrated LLD problems in `case-studies/`.
-- Use `docs/templates/` for lessons, exercises, case studies, sessions, and Architecture Decision Records (ADRs).
+- Use `docs/templates/` for lessons, exercises, case studies, design reviews, and Architecture Decision Records (ADRs).
 - Use `docs/overview/authoring-toolkit.md` to choose tools and validate Markdown.
 - Update `docs/progress/progress.md` only when a topic has actually been completed.
 - Record important alternatives and trade-offs in `design-decisions/` or ADRs.

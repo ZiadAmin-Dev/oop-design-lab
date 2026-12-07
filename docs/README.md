@@ -12,7 +12,6 @@ This folder holds the rules, plans, templates, and records that keep the learnin
 | Templates | [Templates](./templates/README.md) | Reusable starting points for lessons and records |
 | Terms | [Glossary](./glossary/glossary.md) | Short definitions with links to lessons and references |
 | Tracking | [Progress](./progress/progress.md) | What is complete and what remains |
-| Records | [Sessions](./sessions/README.md) | Dated notes from real teaching sessions |
 | Decisions | [Design decisions](./design-decisions/README.md) | ADRs about the repository itself |
 | Snapshot | [Folder tree](./overview/folder-tree.txt) | Generated view of the current structure |
 

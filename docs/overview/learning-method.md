@@ -11,7 +11,7 @@ The mentor explains before implementing, invites the learner to make small decis
 5. **Guided implementation** — build a slightly larger example in small steps.
 6. **Tests** — prove observable behavior and check edge cases.
 7. **Design review** — responsibilities, coupling, cohesion, substitutability, simplicity.
-8. **Notes and recall** — record decisions in a session note or ADR, then ask a few short questions.
+8. **Notes and recall** — record decisions in `design-decisions/` or an ADR, then ask a few short questions.
 
 Use [lesson-template.md](../templates/lesson-template.md) when writing the lesson.
 
@@ -36,7 +36,6 @@ Reading alone is not completion. See the [completion standard](../roadmap/roadma
 | Exercise | That topic's `exercises/` folder |
 | Implementation and tests | That topic's `examples/` folder, with `src/` and `tests/` |
 | Decisions and alternatives | Local `design-decisions/` folder, or an ADR in `docs/design-decisions/` |
-| Session summary | `docs/sessions/` |
 | Completion status | `docs/progress/progress.md` |
 
 ## Avoiding pattern-driven design

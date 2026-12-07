@@ -105,8 +105,6 @@ oop-design-lab/
       progress.md
     roadmap/
       roadmap.md
-    sessions/
-      README.md
     templates/
       adr-template.md
       case-study-template.md
@@ -114,7 +112,6 @@ oop-design-lab/
       exercise-template.md
       lesson-template.md
       README.md
-      session-notes-template.md
   learning-path/
     README.md
     00-oop-foundations/
