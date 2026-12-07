@@ -27,7 +27,7 @@ Every diagram is followed by a short plain-English explanation, so the page stil
 - Draw a diagram only when it answers a concrete design question.
 - Show multiplicities when they are real business rules.
 - Name relationships with verbs where the meaning is not obvious.
-- Do not draw a class for every C# type; show objects that carry design responsibility.
+- Do not draw a class for every TypeScript type; show objects that carry design responsibility.
 - Keep one question per diagram. A giant diagram usually means several diagrams are needed.
 - Use the [authoring toolkit](../../docs/overview/authoring-toolkit.md) to choose a diagram type and validate output before committing.
 

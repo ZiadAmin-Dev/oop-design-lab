@@ -6,9 +6,10 @@ Use this folder only for decisions that affect the learning repository as a whol
 
 | ADR | Decision | Status |
 |---|---|---|
-| [ADR-001](./ADR-001-csharp-toolchain.md) | C# toolchain: .NET 10, nullable enabled, xUnit | Accepted |
+| [ADR-001](./ADR-001-original-toolchain.md) | Original toolchain (historical pointer) | Superseded by ADR-004 |
 | [ADR-002](./ADR-002-independent-labs.md) | Independent labs instead of one mega-solution | Accepted |
 | [ADR-003](./ADR-003-english-only-documentation.md) | English-only documentation | Accepted |
+| [ADR-004](./ADR-004-typescript-toolchain.md) | TypeScript toolchain: Node.js, strict mode, Vitest | Accepted |
 
 ## Rules
 

@@ -2,7 +2,7 @@
 
 Creational patterns separate **what is created** from **who creates it** or **how it is assembled**.
 
-| Pattern | Intent | Use when | Avoid when | C# shape |
+| Pattern | Intent | Use when | Avoid when | TypeScript shape |
 |---|---|---|---|---|
 | Factory Method | Let a subclass decide which product to create | The creator knows when to create but not which concrete type | One constructor with no variation | `abstract Create()` overridden in subclasses |
 | Abstract Factory | Create families of related objects | Products must be consistent as a set | Only one product varies | Interface with several `Create...` methods |

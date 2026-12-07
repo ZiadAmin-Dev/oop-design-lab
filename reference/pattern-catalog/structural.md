@@ -2,7 +2,7 @@
 
 Structural patterns arrange classes and objects so that responsibilities compose cleanly.
 
-| Pattern | Intent | Use when | Avoid when | C# shape |
+| Pattern | Intent | Use when | Avoid when | TypeScript shape |
 |---|---|---|---|---|
 | Adapter | Make an incompatible interface usable | An existing API has the needed behavior but a different contract | You control the API and can change it directly | Wrapper class implementing the target interface |
 | Decorator | Add behavior by wrapping an object | Optional features combine in different ways | One fixed variation, or feature order matters in complex ways | Shared interface; wrapper holds inner instance |

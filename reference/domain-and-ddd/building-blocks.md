@@ -1,6 +1,6 @@
 # DDD Building Blocks
 
-| Block | What it is | C# hint | Common mistake |
+| Block | What it is | TypeScript hint | Common mistake |
 |---|---|---|---|
 | Entity | Has identity that persists through change | `Guid Id`, equality by id | Comparing entities field by field |
 | Value Object | Described only by its values | `record struct Money(decimal Amount, string Currency)` | Giving it an id or mutating it after creation |

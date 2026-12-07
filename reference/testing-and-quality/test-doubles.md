@@ -23,9 +23,9 @@
 - Changing a method name breaks many tests but no behavior.
 - A fake implements only part of the contract and passes by accident.
 
-## xUnit naming used here
+## Test naming used here
 
-`MethodName_Scenario_ExpectedResult`, for example `Add_WhenLineIsNull_Throws`. Arrange–Act–Assert, one behavior per test.
+Vitest `describe`/`it` blocks written as behavior sentences, for example `it('rejects a null line')`. Arrange–Act–Assert, one behavior per test.
 
 ## Related
 

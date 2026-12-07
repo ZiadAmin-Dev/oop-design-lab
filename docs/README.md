@@ -6,7 +6,7 @@ This folder holds the rules, plans, templates, and records that keep the learnin
 |---|---|---|
 | Navigation | [Repository map](./overview/repository-map.md) | What exists and where a new item belongs |
 | Method | [Learning method](./overview/learning-method.md) | Guided Mode, the lesson sequence, definition of understanding |
-| Conventions | [C# guidelines](./overview/csharp-guidelines.md) | Toolchain, language rules, test framework |
+| Conventions | [TypeScript guidelines](./overview/typescript-guidelines.md) | Toolchain, language rules, test framework |
 | Authoring | [Authoring toolkit](./overview/authoring-toolkit.md) | Which tool fits each lesson, diagram rules, validation |
 | Curriculum | [Roadmap](./roadmap/roadmap.md) | All 12 learning areas and their subtopics |
 | Templates | [Templates](./templates/README.md) | Reusable starting points for lessons and records |

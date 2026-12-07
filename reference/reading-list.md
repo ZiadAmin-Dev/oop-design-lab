@@ -4,11 +4,11 @@ A short list of sources to consult during the curriculum. **Essential** means th
 
 | Source | Supports roadmap topics | Level | Why it helps |
 |---|---|---|---|
-| [Microsoft C# documentation](https://learn.microsoft.com/dotnet/csharp/) | 0, all implementation | Essential | Authoritative syntax and language behavior. |
-| [.NET documentation](https://learn.microsoft.com/dotnet/) | 0, 8, 10 | Essential | SDK, project structure, testing, `Task`, collections. |
-| [xUnit documentation](https://xunit.net/) | 8 | Essential | The test framework used in this repository. |
+| [TypeScript documentation](https://www.typescriptlang.org/docs/) | 0, all implementation | Essential | Authoritative syntax, types, and language behavior. |
+| [Node.js documentation](https://nodejs.org/en/docs) | 0, 8, 10 | Essential | Runtime, packages, project structure, testing, async work, collections. |
+| [Vitest documentation](https://vitest.dev/) | 8 | Essential | The test framework used in this repository. |
 | *Design Patterns: Elements of Reusable Object-Oriented Software* (GoF) | 5 | Essential | Original pattern intents, participants, and consequences. |
-| *Agile Principles, Patterns, and Practices in C#* (Martin) | 3, 8 | Essential | SOLID explained with C# examples and design pressure. |
+| *Effective TypeScript* (Vanderkam) | 3, 8 | Essential | SOLID and sound TypeScript design explained with concrete examples and design pressure. |
 | *Refactoring: Improving the Design of Existing Code* (Fowler) | 8 | Essential | Catalog of smells and behavior-preserving refactorings. |
 | *Clean Code* (Martin) | 1, 8 | Supplemental | Naming, small functions, readability. Use critically, not as a rulebook. |
 | *Clean Architecture* (Martin) | 9 | Supplemental | Dependency rule and layer boundaries. |

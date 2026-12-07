@@ -6,7 +6,7 @@ The mentor explains before implementing, invites the learner to make small decis
 
 1. **Problem / motivation** — a realistic requirement or design pain.
 2. **Concept** — what it is, what it solves, and what it does not solve.
-3. **Small C# example** — the minimum that makes the idea visible.
+3. **Small TypeScript example** — the minimum that makes the idea visible.
 4. **Alternatives and trade-offs** — at least one other design and its costs.
 5. **Guided implementation** — build a slightly larger example in small steps.
 6. **Tests** — prove observable behavior and check edge cases.
@@ -22,7 +22,7 @@ You can:
 - explain the problem the concept solves;
 - identify when it is and is not appropriate;
 - describe at least one alternative and its trade-off;
-- implement a small example in C#;
+- implement a small example in TypeScript;
 - test the externally observable behavior;
 - recognize the design pressure that would justify changing the design.
 

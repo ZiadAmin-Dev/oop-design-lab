@@ -65,7 +65,7 @@ Work top to bottom. Do not jump to classes before the first four steps.
 
 ## Completion standard
 
-A case study is complete when you can explain the motivation, implement it in C#, test it, say when the design would not fit, and review the trade-offs. Reading is not completion.
+A case study is complete when you can explain the motivation, implement it in TypeScript, test it, say when the design would not fit, and review the trade-offs. Reading is not completion.
 
 ## Related
 

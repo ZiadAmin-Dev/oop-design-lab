@@ -15,7 +15,7 @@ A reference page is not a lesson. It does not replace the worked example, the te
 
 | Reference | Use it for | Roadmap stages |
 |---|---|---|
-| [C# quick reference](./csharp-quick-reference.md) | Syntax reminders: classes, interfaces, abstract classes, records, access modifiers | 0 |
+| [TypeScript quick reference](./typescript-quick-reference.md) | Syntax reminders: classes, interfaces, abstract classes, access modifiers | 0 |
 | [Design principles](./design-principles/README.md) | GRASP, SOLID, and other principles; naming responsibilities | 1, 3 |
 | [Pattern catalog](./pattern-catalog/README.md) | Pattern intent, use when / avoid when, trade-offs | 5 |
 | [UML reference](./uml/README.md) | Class, sequence, state machine, and other diagram notation | 7 |

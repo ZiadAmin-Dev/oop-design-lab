@@ -37,7 +37,7 @@ For any pattern, be able to answer:
 - **Simplest non-pattern solution:** what works before the pattern is justified?
 - **Pressure:** what change makes the simple solution fail?
 - **Participants:** which roles exist?
-- **C# shape:** interface, abstract class, composition, or delegation?
+- **TypeScript shape:** interface, abstract class, composition, or delegation?
 - **Trade-off:** what does the pattern cost?
 - **When not to use it:** what makes it premature here?
 - **Related patterns:** what else solves a similar problem?

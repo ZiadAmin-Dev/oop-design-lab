@@ -20,7 +20,7 @@ Dependencies point **inward**. Outer layers may reference inner layers; inner la
 
 Each leak makes the rule harder to test and the business rules harder to reuse.
 
-## C# organization hint
+## TypeScript organization hint
 
 Use one project or folder per layer. Put interfaces for infrastructure needs in the **application or domain** layer; implement them in **infrastructure**. Compose everything at one entry point — the **Composition Root**.
 

@@ -19,7 +19,7 @@ What real requirement or design pain makes this concept useful? Show the difficu
 - When it is appropriate:
 - When it is not appropriate:
 
-## 3. Small C# example
+## 3. Small TypeScript example
 
 Show the smallest useful example. Explain the important code decisions, not every line. Use Mermaid for diagrams; see the [authoring toolkit](../overview/authoring-toolkit.md).
 
@@ -54,7 +54,7 @@ A few short questions or one small modification. Do not turn the lesson into an 
 ## Completion check
 
 - [ ] I can explain the motivation.
-- [ ] I can implement it in C#.
+- [ ] I can implement it in TypeScript.
 - [ ] I can say when not to use it.
 - [ ] I tested the behavior.
 - [ ] I reviewed the trade-offs.

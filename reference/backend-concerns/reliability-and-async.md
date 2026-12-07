@@ -1,6 +1,6 @@
 # Reliability and Async Quick Reference
 
-| Concern | What it means | Design response | C# hint |
+| Concern | What it means | Design response | TypeScript hint |
 |---|---|---|---|
 | Idempotency | Repeating a request gives the same result | Use an operation key and remember processed keys | Store key with the result; check before acting |
 | Retry | Try a failed operation again | Retry only transient failures, with backoff and a limit | Do not retry validation errors |

@@ -5,7 +5,7 @@ LSP and ISP: behavioral contracts, substitutability, focused interfaces
 ## Learning flow
 1. Read the lesson and identify the design problem.
 2. Walk through the small example with the mentor.
-3. Implement the guided exercise in C#.
+3. Implement the guided exercise in TypeScript.
 4. Add or run tests that demonstrate the intended behavior.
 5. Record the design choices and trade-offs.
 

@@ -6,13 +6,13 @@ Short working definitions, not full lessons. Follow a link when you need the des
 |---|---|---|
 | Object | An unit with identity, state, and behavior. | [Classes and objects](../../learning-path/00-oop-foundations/01-classes-and-objects/README.md) |
 | Class | The definition used to create objects. | [Classes and objects](../../learning-path/00-oop-foundations/01-classes-and-objects/README.md) |
-| Instance | One object created from a class. | [C# quick reference](../../reference/csharp-quick-reference.md) |
+| Instance | One object created from a class. | [TypeScript quick reference](../../reference/typescript-quick-reference.md) |
 | State | The values an object currently holds. | [Encapsulation](../../learning-path/00-oop-foundations/02-encapsulation-and-abstraction/README.md) |
 | Identity | What makes an object the same object over time, independent of its values. | [DDD building blocks](../../reference/domain-and-ddd/building-blocks.md) |
 | Invariant | A rule that must be true for every valid object state. | [SOLID](../../reference/design-principles/solid.md) |
 | Encapsulation | Hiding internal state and exposing only meaningful behavior. | [Encapsulation in design](../../learning-path/01-object-oriented-design/04-encapsulation-in-design/README.md) |
 | Abstraction | Showing the essential contract while hiding implementation detail. | [Encapsulation and abstraction](../../learning-path/00-oop-foundations/02-encapsulation-and-abstraction/README.md) |
-| Interface | A contract of members that an implementation must provide. | [C# quick reference](../../reference/csharp-quick-reference.md) |
+| Interface | A contract of members that an implementation must provide. | [TypeScript quick reference](../../reference/typescript-quick-reference.md) |
 | Abstract class | A base type that may hold shared state and force subclasses to implement members. | [Inheritance and polymorphism](../../learning-path/00-oop-foundations/03-inheritance-and-polymorphism/README.md) |
 | Polymorphism | Using one contract while different implementations supply the behavior. | [Inheritance and polymorphism](../../learning-path/00-oop-foundations/03-inheritance-and-polymorphism/README.md) |
 | Composition | Building an object from other objects that collaborate. | [Composition and delegation](../../learning-path/00-oop-foundations/04-composition-and-delegation/README.md) |

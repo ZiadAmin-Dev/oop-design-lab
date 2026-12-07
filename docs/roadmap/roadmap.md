@@ -1,16 +1,16 @@
-# Low-Level Design Roadmap â€” C# Edition
+# Low-Level Design Roadmap â€” TypeScript Edition
 
 This roadmap preserves the scope and sequence of the supplied LLD roadmap. It is a curriculum, not a single application specification.
 
 ## How to use this roadmap
 
-Study the stages in order. For each topic, open its module folder, read the lesson, work through a small C# example, add tests, and record the design decision. Do not move on because you finished reading; move on when you can explain, implement, test, and review the trade-offs of the topic.
+Study the stages in order. For each topic, open its module folder, read the lesson, work through a small TypeScript example, add tests, and record the design decision. Do not move on because you finished reading; move on when you can explain, implement, test, and review the trade-offs of the topic.
 
 The table below maps the 12 learning areas to the repository stages and their quick-reference pages. Stage numbers start at 0, so area 1 is stage 0.
 
 | Learning area | Stage | Module | Quick reference |
 |---|---|---|---|
-| 1. OOP Foundations | 0 | [00-oop-foundations](../../learning-path/00-oop-foundations/README.md) | [C# quick reference](../../reference/csharp-quick-reference.md) |
+| 1. OOP Foundations | 0 | [00-oop-foundations](../../learning-path/00-oop-foundations/README.md) | [TypeScript quick reference](../../reference/typescript-quick-reference.md) |
 | 2. Object-Oriented Design Fundamentals | 1 | [01-object-oriented-design](../../learning-path/01-object-oriented-design/README.md) | [GRASP](../../reference/design-principles/grasp.md) |
 | 3. Object Relationships & Dependencies | 2 | [02-relationships-and-dependencies](../../learning-path/02-relationships-and-dependencies/README.md) | [Class diagrams](../../reference/uml/class-diagrams.md) |
 | 4. Design Principles (GRASP, SOLID, DRY, KISS, YAGNI) | 3 | [03-design-principles](../../learning-path/03-design-principles/README.md) | [SOLID](../../reference/design-principles/solid.md), [Other principles](../../reference/design-principles/other-principles.md) |
@@ -110,4 +110,4 @@ Case studies in increasing complexity:
 9. Splitwise / Expense Sharing
 
 ## Completion standard
-A topic is complete only when you can explain the motivation, demonstrate it in C#, discuss when not to use it, test the behavior, and review the trade-offs. Reading alone is not completion.
+A topic is complete only when you can explain the motivation, demonstrate it in TypeScript, discuss when not to use it, test the behavior, and review the trade-offs. Reading alone is not completion.

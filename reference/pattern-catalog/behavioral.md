@@ -2,7 +2,7 @@
 
 Behavioral patterns manage **responsibility and communication** between objects.
 
-| Pattern | Intent | Use when | Avoid when | C# shape |
+| Pattern | Intent | Use when | Avoid when | TypeScript shape |
 |---|---|---|---|---|
 | Strategy | Swap an algorithm behind one contract | Several algorithms solve the same task | There is only one algorithm today and no requested variant | Interface plus concrete strategies; context holds one |
 | Observer | Notify many objects when state changes | Several independent reactions to one event | Only one caller needs to know; direct call is clearer | Event or list of subscribers; explicit unsubscribe |

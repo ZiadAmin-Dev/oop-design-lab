@@ -16,17 +16,17 @@ You will practice how to:
 - test behavior and review a design;
 - change the design when new requirements arrive.
 
-## Important: the ideas are not tied to C#
+## Important: the ideas are not tied to one language
 
 OOP and LLD are **language-independent** ways of thinking. You can use them in Java, C++, TypeScript, Python, Go, Kotlin, or any other language with objects.
 
-- **C# is the main language used for worked examples here.** It is clear, readable, and widely used. It is a teaching tool, not the subject of the repository.
-- When another language explains an idea better, we compare briefly — for example, C++ or TypeScript.
+- **TypeScript is the main language used for worked examples here.** It is clear, readable, and widely used. It is a teaching tool, not the subject of the repository.
+- When another language explains an idea better, we compare briefly — for example, Java or C++.
 - If you prefer another language, keep the design lesson and translate the small example. The decision and the trade-off matter more than the syntax.
 
 This is **not**:
 
-- a C# syntax course;
+- a TypeScript syntax course;
 - a tutorial for one framework;
 - one big application that every lesson belongs to;
 - a list of patterns to memorize.
@@ -79,7 +79,7 @@ Examples stay independent. There is no single root solution that forces unrelate
 - Use tests to prove behavior, not to increase the test count.
 - Do not introduce a design pattern without a real reason.
 - Do not connect every example to one framework or one application.
-- For C# examples we use .NET 10 and xUnit, with nullable reference types enabled; see [ADR-001](./docs/design-decisions/ADR-001-csharp-toolchain.md). These are tooling choices for the labs, not a requirement of OOP or LLD.
+- For TypeScript examples we use Node.js, TypeScript in strict mode, and Vitest; see [ADR-004](./docs/design-decisions/ADR-004-typescript-toolchain.md). These are tooling choices for the labs, not a requirement of OOP or LLD.
 - Authors and agents should follow the [authoring toolkit](./docs/overview/authoring-toolkit.md) for diagram choices, examples, and validation.
 
 ## Language of the documentation

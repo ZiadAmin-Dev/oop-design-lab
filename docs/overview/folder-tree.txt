@@ -88,15 +88,16 @@ oop-design-lab/
   docs/
     README.md
     design-decisions/
-      ADR-001-csharp-toolchain.md
+      ADR-001-original-toolchain.md
       ADR-002-independent-labs.md
       ADR-003-english-only-documentation.md
+      ADR-004-typescript-toolchain.md
       README.md
     glossary/
       glossary.md
     overview/
       authoring-toolkit.md
-      csharp-guidelines.md
+      typescript-guidelines.md
       folder-tree.txt
       learning-method.md
       repository-map.md
@@ -551,7 +552,7 @@ oop-design-lab/
         examples/
         exercises/
   reference/
-    csharp-quick-reference.md
+    typescript-quick-reference.md
     reading-list.md
     README.md
     architecture/

@@ -8,7 +8,7 @@ Use `docs/templates/case-study-template.md` as the complete specification. This 
 - Requirements and assumptions in `requirements/`.
 - Domain vocabulary and model in `domain-model/`.
 - Class, sequence and state diagrams in `diagrams/` when relevant.
-- A focused C# implementation in `src/`.
+- A focused TypeScript implementation in `src/`.
 - Automated tests in `tests/`.
 - Important decisions in `design-decisions/`.
 - At least one requirement change and refactoring exercise in `change-requests/`.

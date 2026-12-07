@@ -13,7 +13,7 @@ The rule is simple: **text first, pictures second, proof third**. A diagram supp
 | What states and events does an object have? | Mermaid `stateDiagram-v2` | In the lesson Markdown |
 | What is the shape of the domain data? | Mermaid `erDiagram`, used sparingly | In the lesson Markdown |
 | What is the workflow, branching, or dependency direction? | Mermaid `flowchart` | In the lesson Markdown |
-| Does the design actually work? | C# project + xUnit tests | `examples/…/src/` and `tests/` |
+| Does the design actually work? | TypeScript project + Vitest tests | `examples/…/src/` and `tests/` |
 | What should the learner try before seeing the answer? | Exercise with task-list criteria | `exercises/` |
 | How do I hide a hint until it is wanted? | `<details>` block | `exercises/` |
 | Are all links still valid? | A local link checker kept outside this repository | Run before committing |
@@ -113,7 +113,7 @@ Never use an external embedded video as the only explanation. Put such links in 
 1. Check Mermaid syntax in `mermaid.live`, or optionally with `npx -y @mermaid-js/mermaid-cli`. No package needs to be installed for normal work.
 2. Verify that every local link resolves. Use a link checker kept outside this repository; helper scripts are not published here.
 
-3. Run `dotnet test` for any C# example and report the real result.
+3. Run `npm test` for any TypeScript example and report the real result.
 4. Confirm the quality checklist below.
 
 ## Quality checklist
@@ -132,4 +132,4 @@ Never use an external embedded video as the only explanation. Put such links in 
 - [Learning method](./learning-method.md)
 - [UML reference](../../reference/uml/README.md)
 - [Lesson template](../templates/lesson-template.md)
-- [ADR-001: toolchain](../design-decisions/ADR-001-csharp-toolchain.md)
+- [ADR-001: toolchain](../design-decisions/ADR-004-typescript-toolchain.md)
