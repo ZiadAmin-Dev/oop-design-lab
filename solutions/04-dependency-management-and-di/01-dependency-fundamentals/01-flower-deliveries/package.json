@@ -1,0 +1,15 @@
+{
+  "name": "flower-deliveries-solution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stage 4 Lesson 01 exercise reference solution: Flower Deliveries.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
