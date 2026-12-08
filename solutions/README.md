@@ -53,5 +53,6 @@ meaningful, following the exercise's reflection questions.
 | 3. Design Principles | [01 GRASP](../learning-path/03-design-principles/01-grasp/README.md) | [Cinema Tickets](../learning-path/03-design-principles/01-grasp/exercises/01-cinema-tickets.md) | [Reference solution](./03-design-principles/01-grasp/01-cinema-tickets/README.md) |
 | 3. Design Principles | [02 SRP](../learning-path/03-design-principles/02-solid-srp/README.md) | [Greenhouse Watering](../learning-path/03-design-principles/02-solid-srp/exercises/01-greenhouse-watering.md) | [Reference solution](./03-design-principles/02-solid-srp/01-greenhouse-watering/README.md) |
 | 3. Design Principles | [03 OCP](../learning-path/03-design-principles/03-solid-ocp/README.md) | [Report Exporters](../learning-path/03-design-principles/03-solid-ocp/exercises/01-report-exporters.md) | [Reference solution](./03-design-principles/03-solid-ocp/01-report-exporters/README.md) |
+| 3. Design Principles | [04 LSP](../learning-path/03-design-principles/04-solid-lsp/README.md) | [Birds](../learning-path/03-design-principles/04-solid-lsp/exercises/01-birds.md) | [Reference solution](./03-design-principles/04-solid-lsp/01-birds/README.md) |
 
 Add a row here whenever a lesson's exercise solution is added.
