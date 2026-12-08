@@ -54,5 +54,6 @@ meaningful, following the exercise's reflection questions.
 | 3. Design Principles | [02 SRP](../learning-path/03-design-principles/02-solid-srp/README.md) | [Greenhouse Watering](../learning-path/03-design-principles/02-solid-srp/exercises/01-greenhouse-watering.md) | [Reference solution](./03-design-principles/02-solid-srp/01-greenhouse-watering/README.md) |
 | 3. Design Principles | [03 OCP](../learning-path/03-design-principles/03-solid-ocp/README.md) | [Report Exporters](../learning-path/03-design-principles/03-solid-ocp/exercises/01-report-exporters.md) | [Reference solution](./03-design-principles/03-solid-ocp/01-report-exporters/README.md) |
 | 3. Design Principles | [04 LSP](../learning-path/03-design-principles/04-solid-lsp/README.md) | [Birds](../learning-path/03-design-principles/04-solid-lsp/exercises/01-birds.md) | [Reference solution](./03-design-principles/04-solid-lsp/01-birds/README.md) |
+| 3. Design Principles | [05 ISP](../learning-path/03-design-principles/05-solid-isp/README.md) | [Media Players](../learning-path/03-design-principles/05-solid-isp/exercises/01-media-players.md) | [Reference solution](./03-design-principles/05-solid-isp/01-media-players/README.md) |
 
 Add a row here whenever a lesson's exercise solution is added.

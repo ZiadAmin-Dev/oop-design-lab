@@ -1,0 +1,15 @@
+{
+  "name": "office-devices-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stage 3 Lesson 05 runnable example: ISP in TypeScript.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
