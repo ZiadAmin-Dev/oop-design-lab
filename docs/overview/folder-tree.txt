@@ -235,25 +235,37 @@ oop-design-lab/
         diagrams/
         examples/
         exercises/
-      02-solid-srp-ocp/
+      02-solid-srp/
         README.md
         design-decisions/
         diagrams/
         examples/
         exercises/
-      03-solid-lsp-isp/
+      03-solid-ocp/
         README.md
         design-decisions/
         diagrams/
         examples/
         exercises/
-      04-solid-dip/
+      04-solid-lsp/
         README.md
         design-decisions/
         diagrams/
         examples/
         exercises/
-      05-additional-principles/
+      05-solid-isp/
+        README.md
+        design-decisions/
+        diagrams/
+        examples/
+        exercises/
+      06-solid-dip/
+        README.md
+        design-decisions/
+        diagrams/
+        examples/
+        exercises/
+      07-additional-principles/
         README.md
         design-decisions/
         diagrams/

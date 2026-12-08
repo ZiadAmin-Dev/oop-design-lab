@@ -23,4 +23,4 @@ A useful principle note answers four questions:
 
 - [GRASP lesson](../../learning-path/03-design-principles/01-grasp/README.md)
 - [SOLID lessons](../../learning-path/03-design-principles/README.md)
-- [Additional principles](../../learning-path/03-design-principles/05-additional-principles/README.md)
+- [Additional principles](../../learning-path/03-design-principles/07-additional-principles/README.md)

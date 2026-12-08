@@ -24,11 +24,11 @@ Short working definitions, not full lessons. Follow a link when you need the des
 | Dependency | A temporary relationship: one object uses another without holding it. | [Dependency design](../../learning-path/02-relationships-and-dependencies/04-dependency-design/README.md) |
 | Coupling | How much one component knows about another component's details. | [Cohesion and coupling](../../learning-path/01-object-oriented-design/03-cohesion-and-coupling/README.md) |
 | Cohesion | How strongly the responsibilities inside one class belong together. | [Cohesion and coupling](../../learning-path/01-object-oriented-design/03-cohesion-and-coupling/README.md) |
-| SRP | One class should have one reason to change. | [SOLID](../../reference/design-principles/solid.md) |
-| OCP | Extend behavior without editing stable code. | [SOLID](../../reference/design-principles/solid.md) |
-| LSP | A subtype must work everywhere its base type is expected. | [SOLID](../../reference/design-principles/solid.md) |
-| ISP | Clients should not depend on methods they do not use. | [SOLID](../../reference/design-principles/solid.md) |
-| DIP | High- and low-level code should depend on abstractions. | [SOLID](../../reference/design-principles/solid.md) |
+| SRP | One class should have one reason to change. | [SRP](../../learning-path/03-design-principles/02-solid-srp/README.md) |
+| OCP | Extend behavior without editing stable code. | [OCP](../../learning-path/03-design-principles/03-solid-ocp/README.md) |
+| LSP | A subtype must work everywhere its base type is expected. | [LSP](../../learning-path/03-design-principles/04-solid-lsp/README.md) |
+| ISP | Clients should not depend on methods they do not use. | [ISP](../../learning-path/03-design-principles/05-solid-isp/README.md) |
+| DIP | High- and low-level code should depend on abstractions. | [DIP](../../learning-path/03-design-principles/06-solid-dip/README.md) |
 | Entity | A domain object with identity and a lifecycle. | [DDD building blocks](../../reference/domain-and-ddd/building-blocks.md) |
 | Value Object | A domain object defined only by its values, with value equality. | [DDD building blocks](../../reference/domain-and-ddd/building-blocks.md) |
 | Aggregate | A cluster treated as one consistency boundary, entered through a root. | [DDD building blocks](../../reference/domain-and-ddd/building-blocks.md) |

@@ -50,7 +50,11 @@ Track completion in [progress](../progress/progress.md).
 
 ## 3. Design Principles â€” GRASP & SOLID
 - GRASP: Information Expert, Creator, Controller, Low Coupling, High Cohesion, Polymorphism, Pure Fabrication, Indirection, Protected Variations.
-- SOLID: SRP, OCP, LSP (preconditions, postconditions, invariants and substitutability), ISP (focused/role-based interfaces), DIP (high/low-level policy and stable abstractions).
+- SRP (Single Responsibility): reasons to change, splitting by actor of change, responsibilities vs fragments.
+- OCP (Open/Closed): extend without editing stable code, variation points, conditional-logic smells.
+- LSP (Liskov Substitution): preconditions, postconditions, invariants and substitutability.
+- ISP (Interface Segregation): focused/role-based interfaces, fat-interface smells.
+- DIP (Dependency Inversion): high/low-level policy, dependency direction, stable abstractions.
 - Other principles: Composition over Inheritance, Program to an Interface, Principle of Least Knowledge, DRY, KISS, YAGNI, Separation of Concerns, Principle of Least Surprise.
 
 ## 4. Dependency Management & Dependency Injection

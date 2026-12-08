@@ -1,6 +1,6 @@
-# 03 Solid Lsp Isp
+# 04 Solid Lsp
 
-LSP and ISP: behavioral contracts, substitutability, focused interfaces
+Liskov Substitution Principle: behavioral contracts, preconditions, postconditions, invariants, substitutability
 
 ## Learning flow
 1. Read the lesson and identify the design problem.

@@ -37,6 +37,8 @@ Example of a violation: `Bird.TurnOnFlyMode()` on a base class, with `Penguin` t
 
 ## Related
 
-- [SRP and OCP lesson](../../learning-path/03-design-principles/02-solid-srp-ocp/README.md)
-- [LSP and ISP lesson](../../learning-path/03-design-principles/03-solid-lsp-isp/README.md)
-- [DIP lesson](../../learning-path/03-design-principles/04-solid-dip/README.md)
+- [SRP lesson](../../learning-path/03-design-principles/02-solid-srp/README.md)
+- [OCP lesson](../../learning-path/03-design-principles/03-solid-ocp/README.md)
+- [LSP lesson](../../learning-path/03-design-principles/04-solid-lsp/README.md)
+- [ISP lesson](../../learning-path/03-design-principles/05-solid-isp/README.md)
+- [DIP lesson](../../learning-path/03-design-principles/06-solid-dip/README.md)

@@ -1,6 +1,6 @@
-# 02 Solid Srp Ocp
+# 03 Solid Ocp
 
-SRP and OCP: reasons to change, extension points and conditional logic
+Open Closed Principle: extend behavior without editing stable code, variation points, conditional logic smells
 
 ## Learning flow
 1. Read the lesson and identify the design problem.

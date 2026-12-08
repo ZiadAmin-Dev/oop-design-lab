@@ -487,7 +487,7 @@ solution is always in
 - [Learning method](../../../docs/overview/learning-method.md) — Guided
   Mode and what counts as understanding
 - Previous stage: [Stage 2 Lesson 04 — Dependency Design](../../02-relationships-and-dependencies/04-dependency-design/README.md)
-- Next lesson: [02-solid-srp-ocp](../02-solid-srp-ocp/README.md)
+- Next lesson: [02-solid-srp](../02-solid-srp/README.md)
 
 ## Completion check
 
