@@ -1,0 +1,15 @@
+{
+  "name": "weather-alerts-solution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference solution for Stage 2 Lesson 04 exercise: Weather Alerts (TypeScript).",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
