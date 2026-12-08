@@ -55,5 +55,6 @@ meaningful, following the exercise's reflection questions.
 | 3. Design Principles | [03 OCP](../learning-path/03-design-principles/03-solid-ocp/README.md) | [Report Exporters](../learning-path/03-design-principles/03-solid-ocp/exercises/01-report-exporters.md) | [Reference solution](./03-design-principles/03-solid-ocp/01-report-exporters/README.md) |
 | 3. Design Principles | [04 LSP](../learning-path/03-design-principles/04-solid-lsp/README.md) | [Birds](../learning-path/03-design-principles/04-solid-lsp/exercises/01-birds.md) | [Reference solution](./03-design-principles/04-solid-lsp/01-birds/README.md) |
 | 3. Design Principles | [05 ISP](../learning-path/03-design-principles/05-solid-isp/README.md) | [Media Players](../learning-path/03-design-principles/05-solid-isp/exercises/01-media-players.md) | [Reference solution](./03-design-principles/05-solid-isp/01-media-players/README.md) |
+| 3. Design Principles | [06 DIP](../learning-path/03-design-principles/06-solid-dip/README.md) | [Secure Door](../learning-path/03-design-principles/06-solid-dip/exercises/01-secure-door.md) | [Reference solution](./03-design-principles/06-solid-dip/01-secure-door/README.md) |
 
 Add a row here whenever a lesson's exercise solution is added.
